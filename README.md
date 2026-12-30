@@ -6,11 +6,9 @@ TwinCut is an open-source agent skill that copies a reference video with your ow
 
 ![Print ad: original above, new artwork and headlines below](demo.gif)
 
-[Watch the TwinCut launch video](launch.mp4)
+[![Watch the TwinCut launch video](launch-poster.png)](launch.mp4)
 
-<video controls width="960" poster="launch-poster.png" src="launch.mp4">
-  <a href="launch.mp4">Watch the TwinCut launch video</a>
-</video>
+[Watch the launch video](launch.mp4) · [Read the captions](launch-captions.srt)
 
 [Watch the synchronized comparison](examples/print/compare.mp4) · [Inspect all five shots](examples/print/compare.jpg) · [Play the edit](examples/print/final.mp4) · [Engineering guide](implementation.md)
 
