@@ -1,0 +1,60 @@
+1
+00:00:00,216 --> 00:00:03,096
+Ever save a reel just for the way it’s edited?
+
+2
+00:00:03,360 --> 00:00:06,411
+I wanted that same timing for my own artwork.
+
+3
+00:00:06,891 --> 00:00:10,219
+But lining up every cut by hand? No thanks.
+
+4
+00:00:10,555 --> 00:00:12,112
+Meet TwinCut.
+
+5
+00:00:12,392 --> 00:00:15,080
+I give my AI agent a link to the reel.
+
+6
+00:00:15,644 --> 00:00:18,140
+The skill maps each cut, measures the framing,
+
+7
+00:00:18,140 --> 00:00:20,615
+and tracks how the titles move.
+
+8
+00:00:21,788 --> 00:00:25,030
+Here, it found five shots. Three seconds each.
+
+9
+00:00:25,891 --> 00:00:28,515
+I add my print and a new headline.
+
+10
+00:00:28,887 --> 00:00:30,615
+Dawn becomes Dusk.
+
+11
+00:00:30,774 --> 00:00:31,922
+Watch this.
+
+12
+00:00:31,957 --> 00:00:35,029
+Different artwork. Same move, right on cue.
+
+13
+00:00:35,394 --> 00:00:37,570
+I get the video and a template.
+
+14
+00:00:37,957 --> 00:00:40,666
+So next time, I can just swap the art.
+
+15
+00:00:41,214 --> 00:00:44,540
+Try TwinCut. It’s open source on GitHub.
+
