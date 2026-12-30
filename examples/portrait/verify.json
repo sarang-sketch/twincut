@@ -1,0 +1,45 @@
+{
+  "checks": {
+    "size": true,
+    "fps": true,
+    "frames": true,
+    "duration": true,
+    "audio_presence": true
+  },
+  "source_frames": 90,
+  "rendered_frames": 90,
+  "expected_frames": 90,
+  "duration_error_s": 0.0,
+  "review_cuts": [],
+  "worst_shot": 1,
+  "shots": [
+    {
+      "id": 1,
+      "score": 96.31,
+      "rgb_mae": 2.21,
+      "edge_score": 89.71,
+      "worst_source_frame": 11,
+      "worst_rendered_frame": 11,
+      "frames": 45,
+      "cut_offset_s": 0.0
+    },
+    {
+      "id": 2,
+      "score": 97.57,
+      "rgb_mae": 2.28,
+      "edge_score": 94.0,
+      "worst_source_frame": 57,
+      "worst_rendered_frame": 57,
+      "frames": 45,
+      "cut_offset_s": 0.0
+    }
+  ],
+  "comparisons": [
+    "compare.jpg",
+    "compare-entry.jpg"
+  ],
+  "comparison_video": {
+    "file": "compare.mp4",
+    "reference": "left"
+  }
+}

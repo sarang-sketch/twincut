@@ -1,0 +1,15 @@
+{
+  "width": 960,
+  "height": 540,
+  "fps": 24.0,
+  "fps_ratio": "24",
+  "duration": 15.0,
+  "rotation": 0,
+  "sar": "1:1",
+  "codec": "h264",
+  "stream": 0,
+  "has_audio": false,
+  "renderer": "hyperframes@0.10.82",
+  "wall_seconds": 38.169,
+  "realtime_factor": 2.545
+}

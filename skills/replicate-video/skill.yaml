@@ -1,0 +1,27 @@
+name: replicate-video
+version: 1.0.0
+license: MIT
+tagline: "They made it a waitlist. We made it a skill."
+description: >-
+  Rebuild a reference video from a local file or public Instagram Reel, Instagram video, YouTube video, YouTube Shorts, TikTok or X link with the user's material. Use for replicate, remake, clone, copy, shot breakdown, matching the edit or animation, and re-rendering a template. Downloads the reference, measures timing, asks the user for their material, renders locally and compares the result.
+entry: SKILL.md
+compatibility:
+  agents: [claude-code, codex, cursor, opencode, gemini-cli, antigravity, copilot]
+  requires: [python3.12, ffmpeg, ffprobe, node>=22.19, npm]
+  vision: required
+install: npx skills add . --skill replicate-video
+inputs:
+  - reference_video: link or file, required
+  - user_photo_or_product: image, optional
+  - user_script: text, optional
+outputs: [final.mp4, template.json, VIDEO.md, compare.jpg, verify.json]
+scripts:
+  main: scripts/run.py
+  ingest: scripts/ingest.py
+  measure: scripts/measure.py
+  transcribe: scripts/transcribe.py
+  motion: scripts/motion.py
+  narrate: scripts/narrate.py
+  render: scripts/render.py
+  verify: scripts/verify.py
+  stitch: scripts/stitch.py

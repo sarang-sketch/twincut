@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "name": "Two horizons / replacement takes",
+  "mode": "C",
+  "source": {
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "fps_ratio": "24",
+    "duration": 3.0,
+    "rotation": 0,
+    "sar": "1:1",
+    "codec": "h264",
+    "stream": 0,
+    "has_audio": false,
+    "frame_count": 72,
+    "variable_frame_rate": false,
+    "aspect": "16:9",
+    "shot_count": 2
+  },
+  "style": {
+    "font_family": "Arial",
+    "caption_style": {
+      "size_pct": 5,
+      "y_pct": 86
+    }
+  },
+  "audio": {
+    "bpm": null,
+    "beats": [],
+    "voice": null,
+    "music": null
+  },
+  "shots": [
+    {
+      "id": 1,
+      "start_frame": 0,
+      "end_frame": 36,
+      "start": 0.0,
+      "end": 1.5,
+      "duration": 1.5,
+      "type": "full-bleed-video",
+      "class": "FILMED",
+      "reference": "keyframes/shot-01-mid.jpg",
+      "background": {
+        "type": "solid",
+        "colour": "#FDCB82"
+      },
+      "elements": [],
+      "subject_box": null,
+      "camera": {
+        "move": "push-in",
+        "speed": "slow"
+      },
+      "transition_to_next": {
+        "type": "cut",
+        "duration": 0
+      },
+      "spoken_line_original": "",
+      "spoken_line_user": "",
+      "caption_words": [
+        {
+          "word": "Sunrise",
+          "start": 0.1,
+          "end": 1.45
+        }
+      ],
+      "notes": "New illustration orientation and caption wording. Cut on frame 36.",
+      "action": "Slow push into an illustrated warm sunrise",
+      "subject_description": "A warm sunrise over rolling hills",
+      "lighting": "Flat poster colours"
+    },
+    {
+      "id": 2,
+      "start_frame": 36,
+      "end_frame": 72,
+      "start": 1.5,
+      "end": 3.0,
+      "duration": 1.5,
+      "type": "full-bleed-video",
+      "class": "FILMED",
+      "reference": "keyframes/shot-02-mid.jpg",
+      "background": {
+        "type": "solid",
+        "colour": "#98E6D6"
+      },
+      "elements": [],
+      "subject_box": null,
+      "camera": {
+        "move": "static",
+        "speed": "none"
+      },
+      "transition_to_next": {
+        "type": "cut",
+        "duration": 0
+      },
+      "spoken_line_original": "",
+      "spoken_line_user": "",
+      "caption_words": [
+        {
+          "word": "Nightfall",
+          "start": 0.1,
+          "end": 1.45
+        }
+      ],
+      "notes": "New illustration orientation and caption wording. Cut on frame 36.",
+      "action": "Hold on a dark blue dusk landscape",
+      "subject_description": "A pale sun on a teal background",
+      "lighting": "Flat poster colours"
+    }
+  ]
+}

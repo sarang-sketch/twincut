@@ -1,0 +1,177 @@
+{
+  "version": 1,
+  "name": "Dusk / art prints",
+  "mode": "B",
+  "source": {
+    "width": 960,
+    "height": 540,
+    "fps": 24.0,
+    "fps_ratio": "24",
+    "duration": 6,
+    "rotation": 0,
+    "sar": "1:1",
+    "codec": "h264",
+    "stream": 0,
+    "has_audio": false,
+    "frame_count": 144,
+    "variable_frame_rate": false,
+    "aspect": "16:9",
+    "shot_count": 2
+  },
+  "style": {
+    "font_family": "Arial",
+    "caption_style": {
+      "size_pct": 5,
+      "y_pct": 86
+    }
+  },
+  "audio": {
+    "bpm": null,
+    "beats": [],
+    "voice": null,
+    "music": null
+  },
+  "shots": [
+    {
+      "id": 1,
+      "start_frame": 0,
+      "end_frame": 72,
+      "start": 0.0,
+      "end": 3.0,
+      "duration": 3.0,
+      "type": "kinetic-type",
+      "class": "CODE",
+      "background": {
+        "type": "solid",
+        "colour": "#172124"
+      },
+      "elements": [
+        {
+          "kind": "shape",
+          "colour": "#FA573E",
+          "x_pct": 50.0,
+          "y_pct": 28.518518518518515,
+          "w_pct": 5.208333333333334,
+          "h_pct": 1.4814814814814814,
+          "border_radius_px": 4
+        },
+        {
+          "kind": "text",
+          "role": "headline",
+          "original_text": "Dawn.",
+          "user_text": "Dusk.",
+          "x_pct": 50.0,
+          "y_pct": 50.0,
+          "size_pct": 20,
+          "colour": "#F9F3DB",
+          "weight": 700,
+          "align": "center",
+          "animation_in": {
+            "type": "rise",
+            "duration": 0.5,
+            "distance_px": 30,
+            "easing": "ease-out"
+          }
+        },
+        {
+          "kind": "text",
+          "role": "label",
+          "user_text": "01   /   THE PRINT SERIES",
+          "x_pct": 50.0,
+          "y_pct": 69.62962962962962,
+          "size_pct": 2.962962962962963,
+          "weight": 700,
+          "colour": "#F9F3DB"
+        }
+      ],
+      "subject_box": null,
+      "camera": {
+        "move": "static"
+      },
+      "transition_to_next": {
+        "type": "cut",
+        "duration": 0
+      },
+      "spoken_line_original": "",
+      "spoken_line_user": "",
+      "caption_words": [],
+      "notes": "Title rises 30 px over the first 12 frames. Arial Bold; captions are part of the layout."
+    },
+    {
+      "id": 2,
+      "start_frame": 72,
+      "end_frame": 144,
+      "start": 3.0,
+      "end": 6.0,
+      "duration": 3.0,
+      "type": "photo-hero",
+      "class": "SWAP",
+      "background": {
+        "type": "solid",
+        "colour": "#F9F3DB"
+      },
+      "elements": [
+        {
+          "kind": "shape",
+          "colour": "#FA573E",
+          "x_pct": 26.5625,
+          "y_pct": 28.518518518518515,
+          "w_pct": 5.208333333333334,
+          "h_pct": 1.4814814814814814,
+          "border_radius_px": 4
+        },
+        {
+          "kind": "text",
+          "role": "headline",
+          "original_text": "New light.",
+          "user_text": "Soft light.",
+          "x_pct": 26.5625,
+          "y_pct": 50.0,
+          "size_pct": 15,
+          "colour": "#172124",
+          "weight": 700,
+          "align": "center",
+          "animation_in": {
+            "type": "rise",
+            "duration": 0.5,
+            "distance_px": 30,
+            "easing": "ease-out"
+          }
+        },
+        {
+          "kind": "text",
+          "role": "label",
+          "user_text": "02   /   LIMITED EDITION",
+          "x_pct": 26.5625,
+          "y_pct": 69.62962962962962,
+          "size_pct": 2.962962962962963,
+          "weight": 700,
+          "colour": "#172124"
+        }
+      ],
+      "subject_box": {
+        "x_pct": 73.95833333333334,
+        "y_pct": 50,
+        "w_pct": 33.333333333333336,
+        "h_pct": 74.07407407407408,
+        "fit": "cover",
+        "user_asset": "user-assets/dusk.png",
+        "motion": {
+          "from_scale": 1,
+          "to_scale": 1.075
+        }
+      },
+      "camera": {
+        "move": "static"
+      },
+      "transition_to_next": {
+        "type": "cut",
+        "duration": 0
+      },
+      "spoken_line_original": "",
+      "spoken_line_user": "",
+      "caption_words": [],
+      "notes": "Title rises 30 px over the first 12 frames. Arial Bold; captions are part of the layout."
+    }
+  ]
+}

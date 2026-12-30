@@ -1,0 +1,80 @@
+{
+  "width": 640,
+  "height": 360,
+  "fps": 24.0,
+  "fps_ratio": "24",
+  "duration": 3.0,
+  "rotation": 0,
+  "sar": "1:1",
+  "codec": "h264",
+  "stream": 0,
+  "has_audio": false,
+  "frame_count": 72,
+  "variable_frame_rate": false,
+  "aspect": "16:9",
+  "detector": "adaptive",
+  "shot_count": 2,
+  "shots": [
+    {
+      "id": 1,
+      "start_frame": 0,
+      "end_frame": 36,
+      "start": 0.0,
+      "end": 1.5,
+      "duration": 1.5,
+      "keyframe": "keyframes/shot-01-mid.jpg",
+      "samples": {
+        "first": 0,
+        "mid": 18,
+        "last": 35
+      },
+      "is_static": false,
+      "short": false,
+      "peak_motion_frames": [
+        3,
+        35
+      ],
+      "content_box_hint": null,
+      "dominant_colours": [
+        "#FDCB82",
+        "#DF4D33",
+        "#1E121C",
+        "#531A23",
+        "#FDD18B"
+      ],
+      "brightness": 0.4171
+    },
+    {
+      "id": 2,
+      "start_frame": 36,
+      "end_frame": 72,
+      "start": 1.5,
+      "end": 3.0,
+      "duration": 1.5,
+      "keyframe": "keyframes/shot-02-mid.jpg",
+      "samples": {
+        "first": 36,
+        "mid": 54,
+        "last": 71
+      },
+      "is_static": false,
+      "short": false,
+      "peak_motion_frames": [
+        39,
+        71
+      ],
+      "content_box_hint": null,
+      "dominant_colours": [
+        "#EEFEBD",
+        "#9AE5D3",
+        "#4A6A64",
+        "#F1FFBC",
+        "#F2FFC2"
+      ],
+      "brightness": 0.8077
+    }
+  ],
+  "contact_sheets": [
+    "contact-sheet.jpg"
+  ]
+}

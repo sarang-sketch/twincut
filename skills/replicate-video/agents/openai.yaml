@@ -1,0 +1,4 @@
+interface:
+  display_name: "Replicate Video"
+  short_description: "Rebuild a reference edit with your own footage and copy"
+  default_prompt: "Use $replicate-video to rebuild the supplied video with my assets, then compare the result with the reference."
